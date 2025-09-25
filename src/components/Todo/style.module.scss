@@ -1,0 +1,11 @@
+.todo{
+  display: grid;
+  gap: 10px;
+  border: 1px solid brown;
+  padding: 2px 5px;
+  grid-template-columns: 20px 150px 150px 80px 15px;
+}
+
+.remove {
+  cursor: pointer;
+}
